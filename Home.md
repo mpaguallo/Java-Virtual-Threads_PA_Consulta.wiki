@@ -124,15 +124,12 @@ try (var scope = new StructuredTaskScope.ShutdownOnFailure()) {
 | Python   | Asyncio             | Tareas asincrónicas no bloqueantes. |
 | JavaScript | Promises / async/await | Modelo de concurrencia basado en eventos. |
 
-> 💡 Java se une a esta tendencia global con una propuesta propia pero poderosa.
 
 ---
 
 ## 🔮 Opinión Personal y Futuro
 
-> 💬 *“Los Virtual Threads representan una revolución silenciosa en el mundo de Java. Permiten que una tecnología madura se adapte a los desafíos modernos sin perder compatibilidad. A medida que se consoliden con soporte en frameworks como Spring o Quarkus, veremos una transición natural hacia arquitecturas más concurrentes, simples y eficientes. El futuro de la concurrencia en Java, sin duda, ya empezó.”*
-
-🌟 Predicción: En pocos años, los virtual threads serán el estándar para desarrollo de servicios en Java. Su adopción crecerá especialmente en sistemas distribuidos y cloud-native.
+> 💬 *“Los Virtual Threads representan una revolución silenciosa en el mundo de Java. Permiten que una tecnología madura se adapte a los desafíos modernos sin perder compatibilidad. A medida que se consoliden con soporte en frameworks como Spring o Quarkus, veremos una transición natural hacia arquitecturas más concurrentes, simples y eficientes. El futuro de la concurrencia en Java, sin duda, ya empezó.Por lo que en pocos años, los virtual threads serán el estándar para desarrollo de servicios en Java. Su adopción crecerá especialmente en sistemas distribuidos y cloud-native.”*
 
 ---
 
