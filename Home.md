@@ -22,7 +22,7 @@
 
 ## 🔍 ¿Qué son los Virtual Threads?
 
-Los **Virtual Threads** son una funcionalidad introducida en Java como parte del Proyecto Loom, cuyo objetivo es simplificar el desarrollo de aplicaciones concurrentes y altamente escalables. A diferencia de los threads tradicionales (plataforma/hardware), los virtual threads son threads ligeros que se gestionan en el nivel de la JVM.
+Los **Virtual Threads** son una funcionalidad introducida en Java , cuyo objetivo es simplificar el desarrollo de aplicaciones concurrentes y altamente escalables. A diferencia de los threads tradicionales (plataforma/hardware), los virtual threads son threads ligeros que se gestionan en el nivel de la JVM.
 
 Esto permite crear millones de hilos sin agotar los recursos del sistema operativo, mejorando significativamente la eficiencia en tareas concurrentes y de I/O intensiva.
 
@@ -127,7 +127,7 @@ try (var scope = new StructuredTaskScope.ShutdownOnFailure()) {
 
 ---
 
-## 🔮 Opinión Personal y Futuro
+## 🔮 Opinión Personal 
 
 > 💬 *“Los Virtual Threads representan una revolución silenciosa en el mundo de Java. Permiten que una tecnología madura se adapte a los desafíos modernos sin perder compatibilidad. A medida que se consoliden con soporte en frameworks como Spring o Quarkus, veremos una transición natural hacia arquitecturas más concurrentes, simples y eficientes. El futuro de la concurrencia en Java, sin duda, ya empezó.Por lo que en pocos años, los virtual threads serán el estándar para desarrollo de servicios en Java. Su adopción crecerá especialmente en sistemas distribuidos y cloud-native.”*
 
