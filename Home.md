@@ -74,17 +74,8 @@ executor.submit(() -> {
 
 ### 🧵 Structured Concurrency
 
-Este concepto busca organizar y controlar la vida útil de los hilos como si fueran bloques de código estructurado, facilitando la depuración y el manejo de errores. Ejemplo:
-
-```java
-try (var scope = new StructuredTaskScope.ShutdownOnFailure()) {
-    Future<String> user  = scope.fork(() -> fetchUser());
-    Future<String> order = scope.fork(() -> fetchOrder());
-    scope.join();  // Espera que ambas tareas terminen
-    scope.throwIfFailed(); 
-}
-```
-
+Este concepto busca organizar y controlar la vida útil de los hilos como si fueran bloques de código estructurado, facilitando la depuración y el manejo de errores. 
+---
 > 📌 Structured Concurrency ayuda a pensar la concurrencia como flujos de control jerárquicos, no como tareas sueltas.
 
 ---
