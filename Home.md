@@ -41,6 +41,18 @@ Esto permite crear millones de hilos sin agotar los recursos del sistema operati
 | Ideal para       | Tareas pesadas o CPU-bound | Tareas I/O intensivas |
 
 > ⚠️ **Importante:** Los virtual threads se montan sobre carrier threads, pero no están ligados permanentemente a uno. Esto permite suspender y retomar su ejecución sin bloquear el sistema.
+---
+
+## 🖥️ Diferencia entre Hilo Tradicional y Hilo Virtual
+
+
+| 🧩 **Característica**         | 🧵 **Hilo Tradicional** (`new Thread`)      | 🌐 **Hilo Virtual** (`Thread.startVirtualThread`)    |
+|------------------------------|---------------------------------------------|------------------------------------------------------|
+| 🧠 **Consumo de memoria**    | 🔴 Alto (~1MB por hilo)                     | 🟢 Muy bajo (decenas de KB)                          |
+| 📈 **Número máximo recomendado** | 🔴 Pocos miles                            | 🟢 Decenas o cientos de miles                        |
+| ⚙️ **Gestión**               | 🖥️ Por el sistema operativo                 | ☕ Por la JVM                                        |
+| 🎯 **Ideal para...**         | 💪 Procesos pesados o pocos hilos          | 🚀 Tareas pequeñas, muchas concurrencias             |
+
 
 ---
 
@@ -76,6 +88,7 @@ executor.submit(() -> {
 
 Este concepto busca organizar y controlar la vida útil de los hilos como si fueran bloques de código estructurado, facilitando la depuración y el manejo de errores. 
 ---
+
 > 📌 Structured Concurrency ayuda a pensar la concurrencia como flujos de control jerárquicos, no como tareas sueltas.
 
 ---
